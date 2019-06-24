@@ -1,1 +1,1 @@
-**ASP.Net Core** web based project by using  **Entity Framework** and **MVC Framework**.Token Based Authentication is Done by using ** JWT** in creating Users.
+**ASP.Net Core** web based project by using  **Entity Framework** and **MVC Framework**.Token Based Authentication is Done by using **JWT** in creating Users.
